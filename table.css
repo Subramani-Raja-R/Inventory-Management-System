@@ -1,62 +1,109 @@
-/* Table Styling */
-table {
-    width: 85%;
-    border-collapse: collapse;
-    margin: auto;
-    font-family: Arial, sans-serif;
+/* table {
+  width: 85%;
+  border-collapse: collapse;
+  margin: auto;
+  font-family: Arial, sans-serif;
 }
 
-/* Table header styling */
 th {
-    background-color: #323232;
-    color: white;
-    padding: 15px;
-    text-align: left;
-    font-size: 16px;
-    text-align: center;
+  background-color: #323232;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-size: 16px;
+  text-align: center;
 }
 
-/* Table data cells styling */
 td {
-    background-color: #f9f9f9;
-    color: #333;
-    padding: 20px;
-    text-align: left;
-    font-size: 14px;
-    border-bottom: 1px solid #ddd;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 20px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #ddd;
 }
 
-/* Table row hover effect */
 tr:hover {
-    background-color: #f1f1f1;
+  background-color: #f1f1f1;
 }
 
-/* Alternate row colors for better readability */
 tr:nth-child(even) {
-    background-color: #f2f2f2;
+  background-color: #f2f2f2;
 }
 
-/* Add a border around the table */
-table, th, td {
-    border: 1px solid #ddd;
+table,
+th,
+td {
+  border: 1px solid #ddd;
 }
 
-/* Styling for the table container (optional) */
-/* .table-container {
-    width: 80%;
-    margin: 0 auto;
-    padding: 20px;
-    background-color: #fff;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
+#tab_con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
 } */
 
-#tab_con{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
-    margin-top: 50px;
+/* General Table Styling */
+table {
+  width: 100%; /* Let table take full space of its parent */
+  max-width: 1200px; /* Keeps it neat on large screens */
+  border-collapse: collapse;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
 }
 
+/* Table Header */
+th {
+  background-color: #323232;
+  color: white;
+  padding: 15px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Table Body */
+td {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 15px 20px;
+  font-size: 14px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Table Borders */
+table,
+th,
+td {
+  border: 1px solid #ddd;
+  font-size: 0.8rem;
+}
+
+/* Hover & Alternating Rows */
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+tr:nth-child(even) td {
+  background-color: #f2f2f2;
+}
+
+/* Table Container */
+#tab_con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  gap: 40px;
+  padding: 30px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto; /* Ensures table scrolls horizontally if needed */
+}

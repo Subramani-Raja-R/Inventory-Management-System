@@ -22,6 +22,7 @@ if (!isset($_SESSION['username'])) {
         gap: 30px;
         margin:60px auto;
         justify-content: center;
+         font-size: 0.8rem;
     }
 
     form{
@@ -31,8 +32,8 @@ if (!isset($_SESSION['username'])) {
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
-        width: 500px;
-        height: 100px;
+        width: 300px;
+        height: 80px;
         padding-left: 40px;
 
     }
